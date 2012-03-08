@@ -1,1 +1,1 @@
-Welcome to the vimrc wiki!
+Welcome to the vim-config wiki!
