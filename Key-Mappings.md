@@ -1,5 +1,4 @@
 #Key Mappings
-**Key mappings of this vim configuration list here:**
 ###Self-defined Key Mappings:###
 `,v`: Edit .vimrc file. (normal mode)  
 `,n`: Toggle between number and relative number. (normal mode)  
@@ -16,3 +15,12 @@
 `,q`: Strip all trailing whitespace in the current file. (normal mode)  
 `\a`: Select all. (normal mode)  
 ###plugin-defined Key Mappings:###
+`,t`: TagbarToggle. (normal mode, [Tagbar](https://github.com/majutsushi/tagbar))  
+`,d`: NERDTreeToggle. (normal mode, [NERD_tree](https://github.com/scrooloose/nerdtree))
+`,f｀: NERDTreeFind. (normal mode, [NERD_tree](https://github.com/scrooloose/nerdtree))
+`,c...`: [NERD_commenter](https://github.com/scrooloose/nerdcommenter)  
+`<C-Space>`: Triggler snippets. ([snipMate](https://github.com/garbas/vim-snipmate))  
+`<C-P>`: [Ctrlp](https://github.com/kien/ctrlp.vim)  
+`,a`: Ack (normal,[Ack](https://github.com/mileszs/ack.vim))  
+`,,...`: [EasyMotion](https://github.com/Lokaltog/vim-easymotion)  
+`,u`: GundoToggle. (normal mode, [Gundo](https://github.com/sjl/gundo.vim))
