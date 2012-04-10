@@ -17,7 +17,7 @@
 ###plugin-defined Key Mappings:###
 `,t`: TagbarToggle. (normal mode, [Tagbar](https://github.com/majutsushi/tagbar))  
 `,d`: NERDTreeToggle. (normal mode, [NERD_tree](https://github.com/scrooloose/nerdtree))  
-`,f｀: NERDTreeFind. (normal mode, [NERD_tree](https://github.com/scrooloose/nerdtree))  
+`,f`: NERDTreeFind. (normal mode, [NERD_tree](https://github.com/scrooloose/nerdtree))  
 `,c...`: [NERD_commenter](https://github.com/scrooloose/nerdcommenter)  
 `<C-Space>`: Triggler snippets. ([snipMate](https://github.com/garbas/vim-snipmate))  
 `<C-P>`: [Ctrlp](https://github.com/kien/ctrlp.vim)  
