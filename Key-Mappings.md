@@ -16,9 +16,16 @@
 `,t`: TagbarToggle. (normal mode, [Tagbar](https://github.com/majutsushi/tagbar))  
 `,d`: NERDTreeToggle. (normal mode, [NERD_tree](https://github.com/scrooloose/nerdtree))  
 `,f`: NERDTreeFind. (normal mode, [NERD_tree](https://github.com/scrooloose/nerdtree))  
-`,c...`: [NERD_commenter](https://github.com/scrooloose/nerdcommenter)  
+`,c...`: [NERD_commenter](https://github.com/scrooloose/nerdcommenter).  
+`<C-E>`: Cancel Neocomplcache completion. (insert mode, [Neocomplcache](https://github.com/Shougo/neocomplcache))  
 `<C-Space>`: Triggler snippets. ([snipMate](https://github.com/garbas/vim-snipmate))  
-`<C-P>`: [Ctrlp](https://github.com/kien/ctrlp.vim)  
-`,a`: Ack (normal,[Ack](https://github.com/mileszs/ack.vim))  
+`d/c/ys...`: [surround](https://github.com/tpope/vim-surround).
+`<C-P>`: [Ctrlp](https://github.com/kien/ctrlp.vim).  
+`,a`: Ack. (normal mode, [Ack](https://github.com/mileszs/ack.vim))  
 `,,...`: [EasyMotion](https://github.com/Lokaltog/vim-easymotion)  
 `,u`: GundoToggle. (normal mode, [Gundo](https://github.com/sjl/gundo.vim))  
+`,r`: SingleCompileRun. (normal mode, [SingleCompile](https://github.com/xuhdev/SingleCompile))  
+`,w`, `,e` and `,b`: [CamelCaseMotion](https://github.com/bkad/CamelCaseMotion).  
+`sj`: SplitjoinSplit. (normal mode, [Splitjoin](https://github.com/AndrewRadev/splitjoin.vim)  
+`sk`: SplitjoinJoin. (normal mode, [Splitjoin](https://github.com/AndrewRadev/splitjoin.vim)  
+`,m`: Unite. (normal mode, [Unite](https://github.com/Shougo/unite.vim))  
