@@ -25,6 +25,7 @@
 `,,...`: [EasyMotion](https://github.com/Lokaltog/vim-easymotion)  
 `,u`: GundoToggle. (normal mode, [Gundo](https://github.com/sjl/gundo.vim))  
 `,r`: SingleCompileRun. (normal mode, [SingleCompile](https://github.com/xuhdev/SingleCompile))  
+`<C-Z>`: [Zencoding](https://github.com/mattn/zencoding-vim)  
 `,w`, `,e` and `,b`: [CamelCaseMotion](https://github.com/bkad/CamelCaseMotion).  
 `sj`: SplitjoinSplit. (normal mode, [Splitjoin](https://github.com/AndrewRadev/splitjoin.vim))  
 `sk`: SplitjoinJoin. (normal mode, [Splitjoin](https://github.com/AndrewRadev/splitjoin.vim))  
