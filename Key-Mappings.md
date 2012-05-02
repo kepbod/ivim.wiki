@@ -26,6 +26,6 @@
 `,u`: GundoToggle. (normal mode, [Gundo](https://github.com/sjl/gundo.vim))  
 `,r`: SingleCompileRun. (normal mode, [SingleCompile](https://github.com/xuhdev/SingleCompile))  
 `,w`, `,e` and `,b`: [CamelCaseMotion](https://github.com/bkad/CamelCaseMotion).  
-`sj`: SplitjoinSplit. (normal mode, [Splitjoin](https://github.com/AndrewRadev/splitjoin.vim)  
-`sk`: SplitjoinJoin. (normal mode, [Splitjoin](https://github.com/AndrewRadev/splitjoin.vim)  
+`sj`: SplitjoinSplit. (normal mode, [Splitjoin](https://github.com/AndrewRadev/splitjoin.vim))  
+`sk`: SplitjoinJoin. (normal mode, [Splitjoin](https://github.com/AndrewRadev/splitjoin.vim))  
 `,m`: Unite. (normal mode, [Unite](https://github.com/Shougo/unite.vim))  
