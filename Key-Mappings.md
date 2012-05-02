@@ -29,3 +29,5 @@
 `sj`: SplitjoinSplit. (normal mode, [Splitjoin](https://github.com/AndrewRadev/splitjoin.vim))  
 `sk`: SplitjoinJoin. (normal mode, [Splitjoin](https://github.com/AndrewRadev/splitjoin.vim))  
 `,m`: Unite. (normal mode, [Unite](https://github.com/Shougo/unite.vim))  
+`,nr`: [NrrwRgn](https://github.com/chrisbra/NrrwRgn)  
+`,x...`: [vimux](https://github.com/benmills/vimux). (see .vimrc)
