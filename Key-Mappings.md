@@ -3,7 +3,6 @@
 `,v`: Edit .vimrc file. (normal mode)  
 `,n`: Toggle between number and relative number. (normal mode)  
 `\c`: Toggle between different colorschems. (normal mode, only available in GUI)  
-`\b`: Toggle between different backgrounds. (normal mode)  
 `,<Space>`: Toggle hlsearch. (normal mode)  
 `<Space>`: Create folds. (visual and select mode)  
 `<Space>`: Toggle folds. (normal mode)  
@@ -13,7 +12,6 @@
 `nn`: Escape to normal mode. (insert, visual and select mode)  
 `\<Splace>`: Comment after the current line. (normal mode)  
 `,q`: Strip all trailing whitespace in the current file. (normal mode)  
-`\a`: Select all. (normal mode)  
 ###plugin-defined Key Mappings:###
 `,t`: TagbarToggle. (normal mode, [Tagbar](https://github.com/majutsushi/tagbar))  
 `,d`: NERDTreeToggle. (normal mode, [NERD_tree](https://github.com/scrooloose/nerdtree))  
