@@ -30,4 +30,4 @@
 `sk`: SplitjoinJoin. (normal mode, [Splitjoin](https://github.com/AndrewRadev/splitjoin.vim))  
 `,m`: Unite. (normal mode, [Unite](https://github.com/Shougo/unite.vim))  
 `,nr`: [NrrwRgn](https://github.com/chrisbra/NrrwRgn)  
-`,x...`: [vimux](https://github.com/benmills/vimux). (see .vimrc)
+`,x...`: [vimux](https://github.com/benmills/vimux). (see [.vimrc](https://github.com/kepbod/vim-config/blob/master/.vimrc))
