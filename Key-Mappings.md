@@ -18,7 +18,7 @@
 `,f`: NERDTreeFind. (normal mode, [NERD_tree](https://github.com/scrooloose/nerdtree))  
 `,c...`: [NERD_commenter](https://github.com/scrooloose/nerdcommenter).  
 `<C-E>`: Cancel Neocomplcache completion. (insert mode, [Neocomplcache](https://github.com/Shougo/neocomplcache))  
-`<C-Space>`: Triggler snippets. ([snipMate](https://github.com/garbas/vim-snipmate))  
+`,,s`: Triggler snippets. ([snipMate](https://github.com/garbas/vim-snipmate))  
 `d/c/ys...`: [surround](https://github.com/tpope/vim-surround).
 `<C-P>`: [Ctrlp](https://github.com/kien/ctrlp.vim).  
 `,a`: Ack. (normal mode, [Ack](https://github.com/mileszs/ack.vim))  
