@@ -31,7 +31,7 @@
 `sk`: SplitjoinJoin. (normal mode, [Splitjoin](https://github.com/AndrewRadev/splitjoin.vim))  
 `,m`: Unite. (normal mode, [Unite](https://github.com/Shougo/unite.vim))  
 `,nr`: [NrrwRgn](https://github.com/chrisbra/NrrwRgn)  
-`,x...`: [vimux](https://github.com/benmills/vimux). (see [.vimrc](https://github.com/kepbod/vim-config/blob/master/.vimrc))  
+`,v...`: [vimux](https://github.com/benmills/vimux). (see [.vimrc](https://github.com/kepbod/vim-config/blob/master/.vimrc))  
 `,P`: Preview Markdown file  
 `[count]gs`: Swap the parameter under the cursor with the next one  
 `[count]gS`: Swap the current parameter with the previous parameter  
