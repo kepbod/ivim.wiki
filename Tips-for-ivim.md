@@ -4,5 +4,12 @@ The terminal in OS doesn't support 256-color, so it's better to use [iTerm2](www
 The default setting in [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/) doesn't support Unicode well, so there may be some display errors when using this Vim configuration in PuTTY. Correct it by setting PuTTY "window"->"translation"->"received data assumed to be in which character set:" to be utf-8.  
 **Fast Start Up in a Telnet Session**  
 When you telnet to a remote machine and fire Vim on that machine, sometimes it takes a lot of time for Vim to start. Instead if you use `vim -X`, it will start vim almost instantaneously. This is because "-X" options tells vim not to connect to the local X server, which can save a lot of startup time. Also `vim -X --noplugin` will not load any plugins in $VIMRUNTIME/plugin directory. This will again speed up the starting and is very useful especially when running vim from a Disk mounted over NFS.  
-**Using Vim in Ubuntu**  
-The default Vim in Ubuntu doesn't support enough languages such as perl and ruby. So it's very awful to use it. Instead of compiling a good Vim from the source code, you could install [vim-nox](http://packages.ubuntu.com/search?keywords=vim-nox) using [synaptic package manager](http://www.nongnu.org/synaptic/)
+**Use Vim in Ubuntu**  
+The default Vim in Ubuntu doesn't support enough languages such as perl and ruby. So it's very awful to use it. Instead of compiling a good Vim from the source code, you could install [vim-nox](http://packages.ubuntu.com/search?keywords=vim-nox) using [synaptic package manager](http://www.nongnu.org/synaptic/)  
+**Open gVim in Ubuntu 12.04+**  
+There is bug in Ubuntu 12.04 in opening gVim from terminal. To fix this issue, please use:
+```bash
+alias gvim="gvim -f"
+```
+or simple add `set guioptions+=f`in the `~/.gvimrc.local`.  
+More details please refer to [issue #1](https://github.com/kepbod/ivim/issues/1). 
