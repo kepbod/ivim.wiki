@@ -13,3 +13,9 @@ alias gvim="gvim -f"
 ```
 or simple add `set guioptions+=f`in the `~/.gvimrc.local`.  
 More details please refer to [issue #1](https://github.com/kepbod/ivim/issues/1). 
+**Add PHP function list**
+```bash
+if [ ! -d $HOME/.vim/dict ]; then mkdir $HOME/.vim/dict; fi
+curl http://www.php.net/manual/en/indexes.functions.php | sed '/class="index"/!d' | grep -oP '>[^<]+</a> - .*</li>' | cut -b2- | sed 's~</a> - ~ ; ~; s~</li>$~~' > $HOME/.vim/dict/php_funclist.txt
+```
+More information, please refer to [issue #4](https://github.com/kepbod/ivim/issues/4)
