@@ -12,7 +12,7 @@ There is bug in Ubuntu 12.04 in opening gVim from terminal. To fix this issue, p
 alias gvim="gvim -f"
 ```
 or simple add `set guioptions+=f`in the `~/.gvimrc.local`.  
-More details please refer to [issue #1](https://github.com/kepbod/ivim/issues/1). 
+More details please refer to [issue #1](https://github.com/kepbod/ivim/issues/1).   
 **Add PHP function list**
 ```bash
 if [ ! -d $HOME/.vim/dict ]; then mkdir $HOME/.vim/dict; fi
