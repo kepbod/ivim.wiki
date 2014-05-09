@@ -1,5 +1,5 @@
-**Use iTerm2 in OS**  
-The terminal in OS doesn't support 256-color, so it's better to use [iTerm2](www.iterm2.com) instead.  
+**Use iTerm2 in OSX**  
+The terminal in OSX doesn't support 256-color, so it's better to use [iTerm2](www.iterm2.com) instead.  
 **Set utf-8 in PuTTY**  
 The default setting in [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/) doesn't support Unicode well, so there may be some display errors when using this Vim configuration in PuTTY. Correct it by setting PuTTY "window"->"translation"->"received data assumed to be in which character set:" to be utf-8.  
 **Fast Start Up in a Telnet Session**  
