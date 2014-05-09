@@ -19,5 +19,5 @@ if [ ! -d $HOME/.vim/dict ]; then mkdir $HOME/.vim/dict; fi
 curl http://www.php.net/manual/en/indexes.functions.php | sed '/class="index"/!d' | grep -oP '>[^<]+</a> - .*</li>' | cut -b2- | sed 's~</a> - ~ ; ~; s~</li>$~~' > $HOME/.vim/dict/php_funclist.txt
 ```
 More information, please refer to [issue #4](https://github.com/kepbod/ivim/issues/4)  
-**Font Patch for Statusline**
+**Font Patch for Statusline**  
 If you want to include fancy font in your Statusline, you should install relevant font patch. [here](https://gist.github.com/kepbod/11075559) is a script for automatic installation. To be noted, this script was only tested in Ubuntu.
