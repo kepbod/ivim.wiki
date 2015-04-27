@@ -3,5 +3,5 @@
 pip install flake8
 pip install jedi
 ```
-## Golane
+## Golang
 Enter Vim, then input `:GoInstallBinaries`.
